@@ -117,13 +117,13 @@ author:
   name             : "高因数"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "爱吃章鱼小丸子"
-  location         : "安徽省合肥市"
-  email            : "gaoyinshu211@gmail.com"
+  location         : "合肥，中国"
+  email            : "mailto:gaoyinshu211@gmail.com"
   # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
   links:
     - label: "Email"
       icon: "fas fa-fw fa-square-envelope"
-      url: "gaoyinshu211@gmail.com"
+      url: "mailto:gaoyinshu211@gmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/"
